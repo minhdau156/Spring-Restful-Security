@@ -1,0 +1,6 @@
+
+
+jwt:
+  signerKey: "cpV9gOSbztYpytKyq2vH00nCnqw+a/Y9r9O5RCicIRrjZsdtRvhXTgFlcisK1Q9m"
+  valid-duration: 7200 #in second
+  refreshable-duration: 720000 # in second
